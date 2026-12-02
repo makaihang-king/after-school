@@ -1,27 +1,33 @@
-# 童年游戏 · 放学后
+﻿# 童年游戏 · 《放学后》（After School）
 
-以 1990 年代中国小镇为背景的童年游戏合集，当前收录 Unity 3D 打圆卡游戏**《放学后》**。
+以 1990 年代中国小镇为背景的童年游戏合集，当前主打 Unity 3D 物理竞技与收集养成独立游戏**《放学后》（打圆片 / 弹玻璃球）**。
 
-- **游戏工程**：[`SummerAfterSchool`](SummerAfterSchool)（Unity 6000.3.25f1）—— 故事、锦标赛、自由约战、铁盒、小卖部、街坊跑腿；玻璃珠是买卖圆片的货币
-- **设计文档**：`打圆片_游戏策划方案_第一版.docx`
+## 仓库结构
 
-## 直接玩
+- **`放学后/`（2026-12 最新可玩构建版）**：包含最新迭代的 `ArtPack/`（3D 场景与道具模型/PBR 贴图）、`Audio/`（空间与材质碰撞音效）、`UI/`（界面主题样式）与 `Assembly-CSharp.dll`（2026-12-01 最新更新），Windows 下可直接运行 `放学后/放学后.exe` 试玩。
+- **`SummerAfterSchool/`（Unity 6000.3.25f1 工程源码与 QA 报告）**：完整 C# 核心玩法、物理调校、NPC 决策、存档系统与原生自动化测试脚本（早期版本源码亦单独锁定于 [`unity-source`](../../tree/unity-source) 分支及 `v1.0-unity-source` 标签）。
+- **设计文档**：[`打圆片_游戏策划方案_第一版.docx`](打圆片_游戏策划方案_第一版.docx) / [`plan_doc.txt`](plan_doc.txt)
 
-仓库当前仅含源码，可按下面的方法在 Unity 中构建出 Windows / Android 版本。
+## 核心玩法与系统设计亮点
 
-## 在 Unity 中继续开发
+- **真实物理手感与三种出手动作**：围绕“拍 / 砸 / 擦（铲）”三种物理发力方式与 0°–360° 自由站位、±35° 片倾角调节构建核心体验；7 维物理属性（重量、厚度、摩擦、硬度、边缘翘度、重心偏移、磨损值）直接影响地面交互与翻面判定。
+- **双模式规则与赌片情绪价值**：支持“翻面制”与“出圈制”，区分练习赛（“玩假的”）与赌注赛（“玩真的”）；铁皮盒收藏系统为每张圆片保留独立履历（获得来源、地点、胜负场次、失而复得记录）。
+- **街区生态与 AI 策略**：包含家、胡同、学校门口、操场、小卖部、老槐树等场景及 4 种打圆片 / 4 种玻璃球摆阵；NPC 具备性格偏好与出手评估决策，并配备围观反应与动态时序推进。
 
-使用 Unity 6000.3.25f1 打开 `SummerAfterSchool`（或双击 `打开Unity工程.cmd`），打开 `Assets/Scenes/SummerTown.unity` 点击 Play。完整说明见 [SummerAfterSchool/README.md](SummerAfterSchool/README.md)。
+## 直接试玩（Windows）
+
+1. 下载仓库中的 `放学后/` 目录（或克隆本仓库）。
+2. 双击运行 `放学后/放学后.exe` 即可直接开始体验。
+
+## 源码构建说明
+
+使用 Unity 6000.3.25f1 打开 `SummerAfterSchool/` 目录下的工程即可继续开发或通过构建脚本导出：
 
 ```powershell
-# 导出 Windows 试玩版
 powershell -ExecutionPolicy Bypass -File .\SummerAfterSchool\Tools\build.ps1
 ```
-
-> 注：Unity 的 `Builds/`（各版本成品，约 2GB）不入库，仓库仅含源码；成品可按上述脚本重新构建。
 
 ## 许可证
 
 - **代码**：[MIT License](LICENSE)
 - **美术 / 模型 / 音频素材与设计文档**：[CC BY-NC 4.0](LICENSE-ASSETS)（署名—非商业性使用），商业使用需联系作者授权
-

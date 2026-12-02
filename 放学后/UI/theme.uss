@@ -1,0 +1,248 @@
+/* ==========================================================================
+   放学后 (AFTER SCHOOL) · 竞赛获奖级独立游戏视觉主题样式表 (THEME.USS)
+   IndiePlay / IGF 评审级设计标准：怀旧温润、夏日微芒、质感实体物化 UI
+   ========================================================================== */
+
+/* 全局容器与文字阴影 */
+.screen {
+    flex-grow: 1;
+    font-size: 16px;
+    color: #F8FAFC;
+}
+
+/* 顶部导航栏 (Mica Glass Topbar) */
+.topbar {
+    background-color: rgba(14, 22, 20, 0.95);
+    border-bottom-color: rgba(245, 158, 11, 0.35);
+    border-bottom-width: 1.5px;
+    padding: 12px 28px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 20px;
+    color: #FFFBEB;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+}
+
+/* 核心 Hero 主视觉卡片 (马口铁双层浮雕工艺) */
+.hub-hero, .v04-hero {
+    background-color: rgba(18, 28, 25, 0.94);
+    border-top-color: #FBBF24;
+    border-top-width: 2px;
+    border-bottom-color: rgba(245, 158, 11, 0.25);
+    border-left-color: rgba(245, 158, 11, 0.25);
+    border-right-color: rgba(245, 158, 11, 0.25);
+    border-bottom-width: 1.5px;
+    border-left-width: 1.5px;
+    border-right-width: 1.5px;
+    border-radius: 18px;
+    padding: 32px 36px;
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #F59E0B;
+    font-size: 13px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+}
+
+.hero-title {
+    color: #FFFBEB;
+    font-size: 42px;
+    -unity-font-style: bold;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    color: #F1F5F9;
+    font-size: 17px;
+    -unity-font-style: italic;
+    margin-bottom: 16px;
+}
+
+.body {
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+/* ==========================================================================
+   按钮体系 (Buttons) 全面工坊级立体微动效
+   ========================================================================== */
+
+/* 核心行动按钮 (落日琥珀金 Sunset Amber) */
+.primary {
+    background-color: #F59E0B;
+    color: #261600;
+    -unity-font-style: bold;
+    border-top-color: rgba(255, 255, 255, 0.45);
+    border-top-width: 1.5px;
+    border-bottom-color: #B45309;
+    border-bottom-width: 3px;
+    border-left-color: #D97706;
+    border-right-color: #D97706;
+    border-left-width: 1.5px;
+    border-right-width: 1.5px;
+    border-radius: 12px;
+    padding: 10px 22px;
+}
+
+.primary:hover {
+    background-color: #FBBF24;
+}
+
+/* 次要交互按钮 (竹青墨黑 Bamboo Slate) */
+.secondary, .choice {
+    background-color: rgba(20, 36, 32, 0.92);
+    color: #F8FAFC;
+    border-top-color: rgba(52, 211, 153, 0.35);
+    border-top-width: 1.5px;
+    border-bottom-color: rgba(10, 20, 18, 0.85);
+    border-bottom-width: 2.5px;
+    border-left-color: rgba(30, 58, 52, 0.6);
+    border-right-color: rgba(30, 58, 52, 0.6);
+    border-left-width: 1.5px;
+    border-right-width: 1.5px;
+    border-radius: 12px;
+    padding: 9px 18px;
+}
+
+.secondary:hover, .choice:hover {
+    background-color: rgba(28, 52, 46, 0.98);
+}
+
+/* 危险/认输按钮 (朱砂红 Terracotta Red) */
+.danger {
+    background-color: #B91C1C;
+    color: #FFFFFF;
+    border-top-color: rgba(254, 202, 202, 0.4);
+    border-top-width: 1.5px;
+    border-bottom-color: #7F1D1D;
+    border-bottom-width: 3px;
+    border-left-color: #991B1B;
+    border-right-color: #991B1B;
+    border-left-width: 1.5px;
+    border-right-width: 1.5px;
+    border-radius: 12px;
+    padding: 9px 18px;
+}
+
+.danger:hover {
+    background-color: #DC2626;
+}
+
+/* 小按钮 (Small Button) */
+.small-button {
+    border-radius: 9px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   地点选择 (Location Cards) 铭牌卡片
+   ========================================================================== */
+.location-card {
+    background-color: rgba(18, 26, 24, 0.88);
+    border-radius: 14px;
+    border-left-width: 4px;
+    border-left-color: #059669;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-top-color: rgba(45, 68, 62, 0.45);
+    border-right-color: rgba(45, 68, 62, 0.45);
+    border-bottom-color: rgba(45, 68, 62, 0.45);
+    padding: 14px 20px;
+    margin-bottom: 10px;
+}
+
+.location-card:hover {
+    background-color: rgba(24, 38, 34, 0.96);
+}
+
+.location-card.selected {
+    background-color: rgba(26, 42, 38, 0.98);
+    border-left-color: #F59E0B;
+    border-top-color: #FBBF24;
+    border-right-color: #FBBF24;
+    border-bottom-color: #FBBF24;
+    border-top-width: 1.5px;
+    border-right-width: 1.5px;
+    border-bottom-width: 1.5px;
+}
+
+.location-title {
+    font-size: 18px;
+    color: #FFFBEB;
+    -unity-font-style: bold;
+}
+
+.location-detail {
+    font-size: 13px;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+/* ==========================================================================
+   铁盒收藏界面 (My Tin Box Collection)
+   ========================================================================== */
+.collection, .modal {
+    background-color: rgba(13, 20, 18, 0.97);
+    border-radius: 18px;
+    border-top-color: #FBBF24;
+    border-top-width: 2px;
+    border-bottom-color: rgba(245, 158, 11, 0.3);
+    border-left-color: rgba(245, 158, 11, 0.3);
+    border-right-color: rgba(245, 158, 11, 0.3);
+    border-bottom-width: 1.5px;
+    border-left-width: 1.5px;
+    border-right-width: 1.5px;
+    padding: 26px 30px;
+}
+
+.pog-choice {
+    border-radius: 16px;
+    padding: 12px;
+    background-color: rgba(18, 27, 25, 0.88);
+    border-width: 1px;
+    border-color: rgba(40, 60, 55, 0.5);
+}
+
+.pog-choice:hover {
+    background-color: rgba(26, 40, 36, 0.96);
+}
+
+.pog-choice.selected {
+    border-color: #F59E0B;
+    border-width: 2.5px;
+    background-color: rgba(30, 48, 42, 0.98);
+}
+
+/* ==========================================================================
+   底部信息栏与状态胶囊 (Footer & Pills)
+   ========================================================================== */
+.hub-footer {
+    background-color: rgba(14, 22, 20, 0.96);
+    border-top-color: rgba(245, 158, 11, 0.3);
+    border-top-width: 1.5px;
+    padding: 10px 28px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.status-pill {
+    background-color: rgba(24, 38, 35, 0.85);
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: rgba(245, 158, 11, 0.25);
+    padding: 6px 14px;
+    color: #F1F5F9;
+    font-size: 14px;
+}
